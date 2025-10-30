@@ -1,0 +1,15 @@
+services:
+  gorag:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: gorag:latest
+    container_name: gorag
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    
+    volumes:
+      - ./models:/app/models:ro
+    environment:
+      MODEL_PATH: /app/models/gemma-3-1b-it-GGUF  

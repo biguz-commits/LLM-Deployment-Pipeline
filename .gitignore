@@ -1,0 +1,4 @@
+.idea
+.app/models/
+.DS_Store
+.app/llama.cpp/
